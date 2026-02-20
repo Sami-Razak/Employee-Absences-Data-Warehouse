@@ -1,0 +1,21 @@
+Employee_ID;First_Name;Last_Name;Department;Position;Employment_Date;Employment_Type
+1;John;Miller;IT;Data Analyst;01.03.2022;Full-Time
+2;Sarah;Smith;HR;HR Manager;15.07.2021;Full-Time
+3;Michael;Brown;Finance;Controller;10.01.2020;Full-Time
+4;Emma;Wilson;Sales;Sales Manager;01.02.2023;Full-Time
+5;Daniel;Taylor;IT;Software Engineer;15.01.2024;Full-Time
+6;Laura;Anderson;Logistics;Planner;01.11.2022;Full-Time
+7;David;Thomas;Production;Supervisor;01.06.2019;Full-Time
+8;Sophia;Moore;Marketing;Marketing Specialist;01.09.2023;Part-Time
+9;James;Jackson;Finance;Accountant;01.04.2021;Full-Time
+10;Olivia;Martin;HR;Recruiter;01.03.2024;Full-Time
+11;Ethan;Lee;IT;System Administrator;15.10.2020;Full-Time
+12;Mia;White;Sales;Sales Assistant;01.01.2023;Part-Time
+13;Noah;Harris;Production;Operator;01.05.2018;Full-Time
+14;Ava;Clark;Logistics;Coordinator;01.08.2022;Full-Time
+15;Liam;Lewis;Marketing;Content Manager;01.11.2021;Full-Time
+16;Isabella;Walker;Finance;Financial Analyst;01.06.2023;Full-Time
+17;Lucas;Hall;IT;BI Developer;01.02.2022;Full-Time
+18;Charlotte;Young;HR;HR Assistant;15.02.2024;Part-Time
+19;Benjamin;King;Production;Maintenance Technician;01.09.2019;Full-Time
+20;Amelia;Scott;Sales;Key Account Manager;01.04.2020;Full-Time

@@ -1,0 +1,852 @@
+Date; Year;Month; Month_Name;Day;Weekday; Is_Weekend;Is_Public_Holiday;Holiday_Name;Is_WorkDay
+01.01.2024;2024;1;Januar ;1;Montag;0;1; New Year's Day;0
+02.01.2024;2024;1;Januar ;2;Dienstag;0;0;;1
+03.01.2024;2024;1;Januar ;3;Mittwoch;0;0;;1
+04.01.2024;2024;1;Januar ;4;Donnerstag;0;0;;1
+05.01.2024;2024;1;Januar ;5;Freitag;0;0;;1
+06.01.2024;2024;1;Januar ;6;Samstag;1;0;;0
+07.01.2024;2024;1;Januar ;7;Sonntag;1;0;;0
+08.01.2024;2024;1;Januar ;8;Montag;0;0;;1
+09.01.2024;2024;1;Januar ;9;Dienstag;0;0;;1
+10.01.2024;2024;1;Januar ;10;Mittwoch;0;0;;1
+11.01.2024;2024;1;Januar ;11;Donnerstag;0;0;;1
+12.01.2024;2024;1;Januar ;12;Freitag;0;0;;1
+13.01.2024;2024;1;Januar ;13;Samstag;1;0;;0
+14.01.2024;2024;1;Januar ;14;Sonntag;1;0;;0
+15.01.2024;2024;1;Januar ;15;Montag;0;0;;1
+16.01.2024;2024;1;Januar ;16;Dienstag;0;0;;1
+17.01.2024;2024;1;Januar ;17;Mittwoch;0;0;;1
+18.01.2024;2024;1;Januar ;18;Donnerstag;0;0;;1
+19.01.2024;2024;1;Januar ;19;Freitag;0;0;;1
+20.01.2024;2024;1;Januar ;20;Samstag;1;0;;0
+21.01.2024;2024;1;Januar ;21;Sonntag;1;0;;0
+22.01.2024;2024;1;Januar ;22;Montag;0;0;;1
+23.01.2024;2024;1;Januar ;23;Dienstag;0;0;;1
+24.01.2024;2024;1;Januar ;24;Mittwoch;0;0;;1
+25.01.2024;2024;1;Januar ;25;Donnerstag;0;0;;1
+26.01.2024;2024;1;Januar ;26;Freitag;0;0;;1
+27.01.2024;2024;1;Januar ;27;Samstag;1;0;;0
+28.01.2024;2024;1;Januar ;28;Sonntag;1;0;;0
+29.01.2024;2024;1;Januar ;29;Montag;0;0;;1
+30.01.2024;2024;1;Januar ;30;Dienstag;0;0;;1
+31.01.2024;2024;1;Januar ;31;Mittwoch;0;0;;1
+01.02.2024;2024;2;Februar ;1;Donnerstag;0;0;;1
+02.02.2024;2024;2;Februar ;2;Freitag;0;0;;1
+03.02.2024;2024;2;Februar ;3;Samstag;1;0;;0
+04.02.2024;2024;2;Februar ;4;Sonntag;1;0;;0
+05.02.2024;2024;2;Februar ;5;Montag;0;0;;1
+06.02.2024;2024;2;Februar ;6;Dienstag;0;0;;1
+07.02.2024;2024;2;Februar ;7;Mittwoch;0;0;;1
+08.02.2024;2024;2;Februar ;8;Donnerstag;0;0;;1
+09.02.2024;2024;2;Februar ;9;Freitag;0;0;;1
+10.02.2024;2024;2;Februar ;10;Samstag;1;0;;0
+11.02.2024;2024;2;Februar ;11;Sonntag;1;0;;0
+12.02.2024;2024;2;Februar ;12;Montag;0;0;;1
+13.02.2024;2024;2;Februar ;13;Dienstag;0;0;;1
+14.02.2024;2024;2;Februar ;14;Mittwoch;0;0;;1
+15.02.2024;2024;2;Februar ;15;Donnerstag;0;0;;1
+16.02.2024;2024;2;Februar ;16;Freitag;0;0;;1
+17.02.2024;2024;2;Februar ;17;Samstag;1;0;;0
+18.02.2024;2024;2;Februar ;18;Sonntag;1;0;;0
+19.02.2024;2024;2;Februar ;19;Montag;0;0;;1
+20.02.2024;2024;2;Februar ;20;Dienstag;0;0;;1
+21.02.2024;2024;2;Februar ;21;Mittwoch;0;0;;1
+22.02.2024;2024;2;Februar ;22;Donnerstag;0;0;;1
+23.02.2024;2024;2;Februar ;23;Freitag;0;0;;1
+24.02.2024;2024;2;Februar ;24;Samstag;1;0;;0
+25.02.2024;2024;2;Februar ;25;Sonntag;1;0;;0
+26.02.2024;2024;2;Februar ;26;Montag;0;0;;1
+27.02.2024;2024;2;Februar ;27;Dienstag;0;0;;1
+28.02.2024;2024;2;Februar ;28;Mittwoch;0;0;;1
+29.02.2024;2024;2;Februar ;29;Donnerstag;0;0;;1
+01.03.2024;2024;3;März ;1;Freitag;0;0;;1
+02.03.2024;2024;3;März ;2;Samstag;1;0;;0
+03.03.2024;2024;3;März ;3;Sonntag;1;0;;0
+04.03.2024;2024;3;März ;4;Montag;0;0;;1
+05.03.2024;2024;3;März ;5;Dienstag;0;0;;1
+06.03.2024;2024;3;März ;6;Mittwoch;0;0;;1
+07.03.2024;2024;3;März ;7;Donnerstag;0;0;;1
+08.03.2024;2024;3;März ;8;Freitag;0;0;;1
+09.03.2024;2024;3;März ;9;Samstag;1;0;;0
+10.03.2024;2024;3;März ;10;Sonntag;1;0;;0
+11.03.2024;2024;3;März ;11;Montag;0;0;;1
+12.03.2024;2024;3;März ;12;Dienstag;0;0;;1
+13.03.2024;2024;3;März ;13;Mittwoch;0;0;;1
+14.03.2024;2024;3;März ;14;Donnerstag;0;0;;1
+15.03.2024;2024;3;März ;15;Freitag;0;0;;1
+16.03.2024;2024;3;März ;16;Samstag;1;0;;0
+17.03.2024;2024;3;März ;17;Sonntag;1;0;;0
+18.03.2024;2024;3;März ;18;Montag;0;0;;1
+19.03.2024;2024;3;März ;19;Dienstag;0;0;;1
+20.03.2024;2024;3;März ;20;Mittwoch;0;0;;1
+21.03.2024;2024;3;März ;21;Donnerstag;0;0;;1
+22.03.2024;2024;3;März ;22;Freitag;0;0;;1
+23.03.2024;2024;3;März ;23;Samstag;1;0;;0
+24.03.2024;2024;3;März ;24;Sonntag;1;0;;0
+25.03.2024;2024;3;März ;25;Montag;0;0;;1
+26.03.2024;2024;3;März ;26;Dienstag;0;0;;1
+27.03.2024;2024;3;März ;27;Mittwoch;0;0;;1
+28.03.2024;2024;3;März ;28;Donnerstag;0;0;;1
+29.03.2024;2024;3;März ;29;Freitag;0;1;Good Friday;0
+30.03.2024;2024;3;März ;30;Samstag;1;0;;0
+31.03.2024;2024;3;März ;31;Sonntag;1;0;;0
+01.04.2024;2024;4;April ;1;Montag;0;1;Easter Monday;0
+02.04.2024;2024;4;April ;2;Dienstag;0;0;;1
+03.04.2024;2024;4;April ;3;Mittwoch;0;0;;1
+04.04.2024;2024;4;April ;4;Donnerstag;0;0;;1
+05.04.2024;2024;4;April ;5;Freitag;0;0;;1
+06.04.2024;2024;4;April ;6;Samstag;1;0;;0
+07.04.2024;2024;4;April ;7;Sonntag;1;0;;0
+08.04.2024;2024;4;April ;8;Montag;0;0;;1
+09.04.2024;2024;4;April ;9;Dienstag;0;0;;1
+10.04.2024;2024;4;April ;10;Mittwoch;0;0;;1
+11.04.2024;2024;4;April ;11;Donnerstag;0;0;;1
+12.04.2024;2024;4;April ;12;Freitag;0;0;;1
+13.04.2024;2024;4;April ;13;Samstag;1;0;;0
+14.04.2024;2024;4;April ;14;Sonntag;1;0;;0
+15.04.2024;2024;4;April ;15;Montag;0;0;;1
+16.04.2024;2024;4;April ;16;Dienstag;0;0;;1
+17.04.2024;2024;4;April ;17;Mittwoch;0;0;;1
+18.04.2024;2024;4;April ;18;Donnerstag;0;0;;1
+19.04.2024;2024;4;April ;19;Freitag;0;0;;1
+20.04.2024;2024;4;April ;20;Samstag;1;0;;0
+21.04.2024;2024;4;April ;21;Sonntag;1;0;;0
+22.04.2024;2024;4;April ;22;Montag;0;0;;1
+23.04.2024;2024;4;April ;23;Dienstag;0;0;;1
+24.04.2024;2024;4;April ;24;Mittwoch;0;0;;1
+25.04.2024;2024;4;April ;25;Donnerstag;0;0;;1
+26.04.2024;2024;4;April ;26;Freitag;0;0;;1
+27.04.2024;2024;4;April ;27;Samstag;1;0;;0
+28.04.2024;2024;4;April ;28;Sonntag;1;0;;0
+29.04.2024;2024;4;April ;29;Montag;0;0;;1
+30.04.2024;2024;4;April ;30;Dienstag;0;0;;1
+01.05.2024;2024;5;Mai ;1;Mittwoch;0;1;Labour Day;0
+02.05.2024;2024;5;Mai ;2;Donnerstag;0;0;;1
+03.05.2024;2024;5;Mai ;3;Freitag;0;0;;1
+04.05.2024;2024;5;Mai ;4;Samstag;1;0;;0
+05.05.2024;2024;5;Mai ;5;Sonntag;1;0;;0
+06.05.2024;2024;5;Mai ;6;Montag;0;0;;1
+07.05.2024;2024;5;Mai ;7;Dienstag;0;0;;1
+08.05.2024;2024;5;Mai ;8;Mittwoch;0;0;;1
+09.05.2024;2024;5;Mai ;9;Donnerstag;0;0;;1
+10.05.2024;2024;5;Mai ;10;Freitag;0;0;;1
+11.05.2024;2024;5;Mai ;11;Samstag;1;0;;0
+12.05.2024;2024;5;Mai ;12;Sonntag;1;0;;0
+13.05.2024;2024;5;Mai ;13;Montag;0;0;;1
+14.05.2024;2024;5;Mai ;14;Dienstag;0;0;;1
+15.05.2024;2024;5;Mai ;15;Mittwoch;0;0;;1
+16.05.2024;2024;5;Mai ;16;Donnerstag;0;0;;1
+17.05.2024;2024;5;Mai ;17;Freitag;0;0;;1
+18.05.2024;2024;5;Mai ;18;Samstag;1;0;;0
+19.05.2024;2024;5;Mai ;19;Sonntag;1;0;;0
+20.05.2024;2024;5;Mai ;20;Montag;0;0;;1
+21.05.2024;2024;5;Mai ;21;Dienstag;0;0;;1
+22.05.2024;2024;5;Mai ;22;Mittwoch;0;0;;1
+23.05.2024;2024;5;Mai ;23;Donnerstag;0;0;;1
+24.05.2024;2024;5;Mai ;24;Freitag;0;0;;1
+25.05.2024;2024;5;Mai ;25;Samstag;1;0;;0
+26.05.2024;2024;5;Mai ;26;Sonntag;1;0;;0
+27.05.2024;2024;5;Mai ;27;Montag;0;0;;1
+28.05.2024;2024;5;Mai ;28;Dienstag;0;0;;1
+29.05.2024;2024;5;Mai ;29;Mittwoch;0;0;;1
+30.05.2024;2024;5;Mai ;30;Donnerstag;0;0;;1
+31.05.2024;2024;5;Mai ;31;Freitag;0;0;;1
+01.06.2024;2024;6;Juni ;1;Samstag;1;0;;0
+02.06.2024;2024;6;Juni ;2;Sonntag;1;0;;0
+03.06.2024;2024;6;Juni ;3;Montag;0;0;;1
+04.06.2024;2024;6;Juni ;4;Dienstag;0;0;;1
+05.06.2024;2024;6;Juni ;5;Mittwoch;0;0;;1
+06.06.2024;2024;6;Juni ;6;Donnerstag;0;0;;1
+07.06.2024;2024;6;Juni ;7;Freitag;0;0;;1
+08.06.2024;2024;6;Juni ;8;Samstag;1;0;;0
+09.06.2024;2024;6;Juni ;9;Sonntag;1;0;;0
+10.06.2024;2024;6;Juni ;10;Montag;0;0;;1
+11.06.2024;2024;6;Juni ;11;Dienstag;0;0;;1
+12.06.2024;2024;6;Juni ;12;Mittwoch;0;0;;1
+13.06.2024;2024;6;Juni ;13;Donnerstag;0;0;;1
+14.06.2024;2024;6;Juni ;14;Freitag;0;0;;1
+15.06.2024;2024;6;Juni ;15;Samstag;1;0;;0
+16.06.2024;2024;6;Juni ;16;Sonntag;1;0;;0
+17.06.2024;2024;6;Juni ;17;Montag;0;0;;1
+18.06.2024;2024;6;Juni ;18;Dienstag;0;0;;1
+19.06.2024;2024;6;Juni ;19;Mittwoch;0;0;;1
+20.06.2024;2024;6;Juni ;20;Donnerstag;0;0;;1
+21.06.2024;2024;6;Juni ;21;Freitag;0;0;;1
+22.06.2024;2024;6;Juni ;22;Samstag;1;0;;0
+23.06.2024;2024;6;Juni ;23;Sonntag;1;0;;0
+24.06.2024;2024;6;Juni ;24;Montag;0;0;;1
+25.06.2024;2024;6;Juni ;25;Dienstag;0;0;;1
+26.06.2024;2024;6;Juni ;26;Mittwoch;0;0;;1
+27.06.2024;2024;6;Juni ;27;Donnerstag;0;0;;1
+28.06.2024;2024;6;Juni ;28;Freitag;0;0;;1
+29.06.2024;2024;6;Juni ;29;Samstag;1;0;;0
+30.06.2024;2024;6;Juni ;30;Sonntag;1;0;;0
+01.07.2024;2024;7;Juli ;1;Montag;0;0;;1
+02.07.2024;2024;7;Juli ;2;Dienstag;0;0;;1
+03.07.2024;2024;7;Juli ;3;Mittwoch;0;0;;1
+04.07.2024;2024;7;Juli ;4;Donnerstag;0;0;;1
+05.07.2024;2024;7;Juli ;5;Freitag;0;0;;1
+06.07.2024;2024;7;Juli ;6;Samstag;1;0;;0
+07.07.2024;2024;7;Juli ;7;Sonntag;1;0;;0
+08.07.2024;2024;7;Juli ;8;Montag;0;0;;1
+09.07.2024;2024;7;Juli ;9;Dienstag;0;0;;1
+10.07.2024;2024;7;Juli ;10;Mittwoch;0;0;;1
+11.07.2024;2024;7;Juli ;11;Donnerstag;0;0;;1
+12.07.2024;2024;7;Juli ;12;Freitag;0;0;;1
+13.07.2024;2024;7;Juli ;13;Samstag;1;0;;0
+14.07.2024;2024;7;Juli ;14;Sonntag;1;0;;0
+15.07.2024;2024;7;Juli ;15;Montag;0;0;;1
+16.07.2024;2024;7;Juli ;16;Dienstag;0;0;;1
+17.07.2024;2024;7;Juli ;17;Mittwoch;0;0;;1
+18.07.2024;2024;7;Juli ;18;Donnerstag;0;0;;1
+19.07.2024;2024;7;Juli ;19;Freitag;0;0;;1
+20.07.2024;2024;7;Juli ;20;Samstag;1;0;;0
+21.07.2024;2024;7;Juli ;21;Sonntag;1;0;;0
+22.07.2024;2024;7;Juli ;22;Montag;0;0;;1
+23.07.2024;2024;7;Juli ;23;Dienstag;0;0;;1
+24.07.2024;2024;7;Juli ;24;Mittwoch;0;0;;1
+25.07.2024;2024;7;Juli ;25;Donnerstag;0;0;;1
+26.07.2024;2024;7;Juli ;26;Freitag;0;0;;1
+27.07.2024;2024;7;Juli ;27;Samstag;1;0;;0
+28.07.2024;2024;7;Juli ;28;Sonntag;1;0;;0
+29.07.2024;2024;7;Juli ;29;Montag;0;0;;1
+30.07.2024;2024;7;Juli ;30;Dienstag;0;0;;1
+31.07.2024;2024;7;Juli ;31;Mittwoch;0;0;;1
+01.08.2024;2024;8;August ;1;Donnerstag;0;0;;1
+02.08.2024;2024;8;August ;2;Freitag;0;0;;1
+03.08.2024;2024;8;August ;3;Samstag;1;0;;0
+04.08.2024;2024;8;August ;4;Sonntag;1;0;;0
+05.08.2024;2024;8;August ;5;Montag;0;0;;1
+06.08.2024;2024;8;August ;6;Dienstag;0;0;;1
+07.08.2024;2024;8;August ;7;Mittwoch;0;0;;1
+08.08.2024;2024;8;August ;8;Donnerstag;0;0;;1
+09.08.2024;2024;8;August ;9;Freitag;0;0;;1
+10.08.2024;2024;8;August ;10;Samstag;1;0;;0
+11.08.2024;2024;8;August ;11;Sonntag;1;0;;0
+12.08.2024;2024;8;August ;12;Montag;0;0;;1
+13.08.2024;2024;8;August ;13;Dienstag;0;0;;1
+14.08.2024;2024;8;August ;14;Mittwoch;0;0;;1
+15.08.2024;2024;8;August ;15;Donnerstag;0;0;;1
+16.08.2024;2024;8;August ;16;Freitag;0;0;;1
+17.08.2024;2024;8;August ;17;Samstag;1;0;;0
+18.08.2024;2024;8;August ;18;Sonntag;1;0;;0
+19.08.2024;2024;8;August ;19;Montag;0;0;;1
+20.08.2024;2024;8;August ;20;Dienstag;0;0;;1
+21.08.2024;2024;8;August ;21;Mittwoch;0;0;;1
+22.08.2024;2024;8;August ;22;Donnerstag;0;0;;1
+23.08.2024;2024;8;August ;23;Freitag;0;0;;1
+24.08.2024;2024;8;August ;24;Samstag;1;0;;0
+25.08.2024;2024;8;August ;25;Sonntag;1;0;;0
+26.08.2024;2024;8;August ;26;Montag;0;0;;1
+27.08.2024;2024;8;August ;27;Dienstag;0;0;;1
+28.08.2024;2024;8;August ;28;Mittwoch;0;0;;1
+29.08.2024;2024;8;August ;29;Donnerstag;0;0;;1
+30.08.2024;2024;8;August ;30;Freitag;0;0;;1
+31.08.2024;2024;8;August ;31;Samstag;1;0;;0
+01.09.2024;2024;9;September ;1;Sonntag;1;0;;0
+02.09.2024;2024;9;September ;2;Montag;0;0;;1
+03.09.2024;2024;9;September ;3;Dienstag;0;0;;1
+04.09.2024;2024;9;September ;4;Mittwoch;0;0;;1
+05.09.2024;2024;9;September ;5;Donnerstag;0;0;;1
+06.09.2024;2024;9;September ;6;Freitag;0;0;;1
+07.09.2024;2024;9;September ;7;Samstag;1;0;;0
+08.09.2024;2024;9;September ;8;Sonntag;1;0;;0
+09.09.2024;2024;9;September ;9;Montag;0;0;;1
+10.09.2024;2024;9;September ;10;Dienstag;0;0;;1
+11.09.2024;2024;9;September ;11;Mittwoch;0;0;;1
+12.09.2024;2024;9;September ;12;Donnerstag;0;0;;1
+13.09.2024;2024;9;September ;13;Freitag;0;0;;1
+14.09.2024;2024;9;September ;14;Samstag;1;0;;0
+15.09.2024;2024;9;September ;15;Sonntag;1;0;;0
+16.09.2024;2024;9;September ;16;Montag;0;0;;1
+17.09.2024;2024;9;September ;17;Dienstag;0;0;;1
+18.09.2024;2024;9;September ;18;Mittwoch;0;0;;1
+19.09.2024;2024;9;September ;19;Donnerstag;0;0;;1
+20.09.2024;2024;9;September ;20;Freitag;0;0;;1
+21.09.2024;2024;9;September ;21;Samstag;1;0;;0
+22.09.2024;2024;9;September ;22;Sonntag;1;0;;0
+23.09.2024;2024;9;September ;23;Montag;0;0;;1
+24.09.2024;2024;9;September ;24;Dienstag;0;0;;1
+25.09.2024;2024;9;September ;25;Mittwoch;0;0;;1
+26.09.2024;2024;9;September ;26;Donnerstag;0;0;;1
+27.09.2024;2024;9;September ;27;Freitag;0;0;;1
+28.09.2024;2024;9;September ;28;Samstag;1;0;;0
+29.09.2024;2024;9;September ;29;Sonntag;1;0;;0
+30.09.2024;2024;9;September ;30;Montag;0;0;;1
+01.10.2024;2024;10;Oktober ;1;Dienstag;0;0;;1
+02.10.2024;2024;10;Oktober ;2;Mittwoch;0;0;;1
+03.10.2024;2024;10;Oktober ;3;Donnerstag;0;0;;1
+04.10.2024;2024;10;Oktober ;4;Freitag;0;0;;1
+05.10.2024;2024;10;Oktober ;5;Samstag;1;0;;0
+06.10.2024;2024;10;Oktober ;6;Sonntag;1;0;;0
+07.10.2024;2024;10;Oktober ;7;Montag;0;0;;1
+08.10.2024;2024;10;Oktober ;8;Dienstag;0;0;;1
+09.10.2024;2024;10;Oktober ;9;Mittwoch;0;0;;1
+10.10.2024;2024;10;Oktober ;10;Donnerstag;0;0;;1
+11.10.2024;2024;10;Oktober ;11;Freitag;0;0;;1
+12.10.2024;2024;10;Oktober ;12;Samstag;1;0;;0
+13.10.2024;2024;10;Oktober ;13;Sonntag;1;0;;0
+14.10.2024;2024;10;Oktober ;14;Montag;0;0;;1
+15.10.2024;2024;10;Oktober ;15;Dienstag;0;0;;1
+16.10.2024;2024;10;Oktober ;16;Mittwoch;0;0;;1
+17.10.2024;2024;10;Oktober ;17;Donnerstag;0;0;;1
+18.10.2024;2024;10;Oktober ;18;Freitag;0;0;;1
+19.10.2024;2024;10;Oktober ;19;Samstag;1;0;;0
+20.10.2024;2024;10;Oktober ;20;Sonntag;1;0;;0
+21.10.2024;2024;10;Oktober ;21;Montag;0;0;;1
+22.10.2024;2024;10;Oktober ;22;Dienstag;0;0;;1
+23.10.2024;2024;10;Oktober ;23;Mittwoch;0;0;;1
+24.10.2024;2024;10;Oktober ;24;Donnerstag;0;0;;1
+25.10.2024;2024;10;Oktober ;25;Freitag;0;0;;1
+26.10.2024;2024;10;Oktober ;26;Samstag;1;0;;0
+27.10.2024;2024;10;Oktober ;27;Sonntag;1;0;;0
+28.10.2024;2024;10;Oktober ;28;Montag;0;0;;1
+29.10.2024;2024;10;Oktober ;29;Dienstag;0;0;;1
+30.10.2024;2024;10;Oktober ;30;Mittwoch;0;0;;1
+31.10.2024;2024;10;Oktober ;31;Donnerstag;0;0;;1
+01.11.2024;2024;11;November ;1;Freitag;0;0;;1
+02.11.2024;2024;11;November ;2;Samstag;1;0;;0
+03.11.2024;2024;11;November ;3;Sonntag;1;0;;0
+04.11.2024;2024;11;November ;4;Montag;0;0;;1
+05.11.2024;2024;11;November ;5;Dienstag;0;0;;1
+06.11.2024;2024;11;November ;6;Mittwoch;0;0;;1
+07.11.2024;2024;11;November ;7;Donnerstag;0;0;;1
+08.11.2024;2024;11;November ;8;Freitag;0;0;;1
+09.11.2024;2024;11;November ;9;Samstag;1;0;;0
+10.11.2024;2024;11;November ;10;Sonntag;1;0;;0
+11.11.2024;2024;11;November ;11;Montag;0;0;;1
+12.11.2024;2024;11;November ;12;Dienstag;0;0;;1
+13.11.2024;2024;11;November ;13;Mittwoch;0;0;;1
+14.11.2024;2024;11;November ;14;Donnerstag;0;0;;1
+15.11.2024;2024;11;November ;15;Freitag;0;0;;1
+16.11.2024;2024;11;November ;16;Samstag;1;0;;0
+17.11.2024;2024;11;November ;17;Sonntag;1;0;;0
+18.11.2024;2024;11;November ;18;Montag;0;0;;1
+19.11.2024;2024;11;November ;19;Dienstag;0;0;;1
+20.11.2024;2024;11;November ;20;Mittwoch;0;0;;1
+21.11.2024;2024;11;November ;21;Donnerstag;0;0;;1
+22.11.2024;2024;11;November ;22;Freitag;0;0;;1
+23.11.2024;2024;11;November ;23;Samstag;1;0;;0
+24.11.2024;2024;11;November ;24;Sonntag;1;0;;0
+25.11.2024;2024;11;November ;25;Montag;0;0;;1
+26.11.2024;2024;11;November ;26;Dienstag;0;0;;1
+27.11.2024;2024;11;November ;27;Mittwoch;0;0;;1
+28.11.2024;2024;11;November ;28;Donnerstag;0;0;;1
+29.11.2024;2024;11;November ;29;Freitag;0;0;;1
+30.11.2024;2024;11;November ;30;Samstag;1;0;;0
+01.12.2024;2024;12;Dezember ;1;Sonntag;1;0;;0
+02.12.2024;2024;12;Dezember ;2;Montag;0;0;;1
+03.12.2024;2024;12;Dezember ;3;Dienstag;0;0;;1
+04.12.2024;2024;12;Dezember ;4;Mittwoch;0;0;;1
+05.12.2024;2024;12;Dezember ;5;Donnerstag;0;0;;1
+06.12.2024;2024;12;Dezember ;6;Freitag;0;0;;1
+07.12.2024;2024;12;Dezember ;7;Samstag;1;0;;0
+08.12.2024;2024;12;Dezember ;8;Sonntag;1;0;;0
+09.12.2024;2024;12;Dezember ;9;Montag;0;0;;1
+10.12.2024;2024;12;Dezember ;10;Dienstag;0;0;;1
+11.12.2024;2024;12;Dezember ;11;Mittwoch;0;0;;1
+12.12.2024;2024;12;Dezember ;12;Donnerstag;0;0;;1
+13.12.2024;2024;12;Dezember ;13;Freitag;0;0;;1
+14.12.2024;2024;12;Dezember ;14;Samstag;1;0;;0
+15.12.2024;2024;12;Dezember ;15;Sonntag;1;0;;0
+16.12.2024;2024;12;Dezember ;16;Montag;0;0;;1
+17.12.2024;2024;12;Dezember ;17;Dienstag;0;0;;1
+18.12.2024;2024;12;Dezember ;18;Mittwoch;0;0;;1
+19.12.2024;2024;12;Dezember ;19;Donnerstag;0;0;;1
+20.12.2024;2024;12;Dezember ;20;Freitag;0;0;;1
+21.12.2024;2024;12;Dezember ;21;Samstag;1;0;;0
+22.12.2024;2024;12;Dezember ;22;Sonntag;1;0;;0
+23.12.2024;2024;12;Dezember ;23;Montag;0;0;;1
+24.12.2024;2024;12;Dezember ;24;Dienstag;0;0;;1
+25.12.2024;2024;12;Dezember ;25;Mittwoch;0;1;Christmas Day;0
+26.12.2024;2024;12;Dezember ;26;Donnerstag;0;0;;1
+27.12.2024;2024;12;Dezember ;27;Freitag;0;0;;1
+28.12.2024;2024;12;Dezember ;28;Samstag;1;0;;0
+29.12.2024;2024;12;Dezember ;29;Sonntag;1;0;;0
+30.12.2024;2024;12;Dezember ;30;Montag;0;0;;1
+31.12.2024;2024;12;Dezember ;31;Dienstag;0;0;;1
+01.01.2025;2025;1;Januar ;1;Mittwoch;0;1;New Year's Day;0
+02.01.2025;2025;1;Januar ;2;Donnerstag;0;0;;1
+03.01.2025;2025;1;Januar ;3;Freitag;0;0;;1
+04.01.2025;2025;1;Januar ;4;Samstag;1;0;;0
+05.01.2025;2025;1;Januar ;5;Sonntag;1;0;;0
+06.01.2025;2025;1;Januar ;6;Montag;0;0;;1
+07.01.2025;2025;1;Januar ;7;Dienstag;0;0;;1
+08.01.2025;2025;1;Januar ;8;Mittwoch;0;0;;1
+09.01.2025;2025;1;Januar ;9;Donnerstag;0;0;;1
+10.01.2025;2025;1;Januar ;10;Freitag;0;0;;1
+11.01.2025;2025;1;Januar ;11;Samstag;1;0;;0
+12.01.2025;2025;1;Januar ;12;Sonntag;1;0;;0
+13.01.2025;2025;1;Januar ;13;Montag;0;0;;1
+14.01.2025;2025;1;Januar ;14;Dienstag;0;0;;1
+15.01.2025;2025;1;Januar ;15;Mittwoch;0;0;;1
+16.01.2025;2025;1;Januar ;16;Donnerstag;0;0;;1
+17.01.2025;2025;1;Januar ;17;Freitag;0;0;;1
+18.01.2025;2025;1;Januar ;18;Samstag;1;0;;0
+19.01.2025;2025;1;Januar ;19;Sonntag;1;0;;0
+20.01.2025;2025;1;Januar ;20;Montag;0;0;;1
+21.01.2025;2025;1;Januar ;21;Dienstag;0;0;;1
+22.01.2025;2025;1;Januar ;22;Mittwoch;0;0;;1
+23.01.2025;2025;1;Januar ;23;Donnerstag;0;0;;1
+24.01.2025;2025;1;Januar ;24;Freitag;0;0;;1
+25.01.2025;2025;1;Januar ;25;Samstag;1;0;;0
+26.01.2025;2025;1;Januar ;26;Sonntag;1;0;;0
+27.01.2025;2025;1;Januar ;27;Montag;0;0;;1
+28.01.2025;2025;1;Januar ;28;Dienstag;0;0;;1
+29.01.2025;2025;1;Januar ;29;Mittwoch;0;0;;1
+30.01.2025;2025;1;Januar ;30;Donnerstag;0;0;;1
+31.01.2025;2025;1;Januar ;31;Freitag;0;0;;1
+01.02.2025;2025;2;Februar ;1;Samstag;1;0;;0
+02.02.2025;2025;2;Februar ;2;Sonntag;1;0;;0
+03.02.2025;2025;2;Februar ;3;Montag;0;0;;1
+04.02.2025;2025;2;Februar ;4;Dienstag;0;0;;1
+05.02.2025;2025;2;Februar ;5;Mittwoch;0;0;;1
+06.02.2025;2025;2;Februar ;6;Donnerstag;0;0;;1
+07.02.2025;2025;2;Februar ;7;Freitag;0;0;;1
+08.02.2025;2025;2;Februar ;8;Samstag;1;0;;0
+09.02.2025;2025;2;Februar ;9;Sonntag;1;0;;0
+10.02.2025;2025;2;Februar ;10;Montag;0;0;;1
+11.02.2025;2025;2;Februar ;11;Dienstag;0;0;;1
+12.02.2025;2025;2;Februar ;12;Mittwoch;0;0;;1
+13.02.2025;2025;2;Februar ;13;Donnerstag;0;0;;1
+14.02.2025;2025;2;Februar ;14;Freitag;0;0;;1
+15.02.2025;2025;2;Februar ;15;Samstag;1;0;;0
+16.02.2025;2025;2;Februar ;16;Sonntag;1;0;;0
+17.02.2025;2025;2;Februar ;17;Montag;0;0;;1
+18.02.2025;2025;2;Februar ;18;Dienstag;0;0;;1
+19.02.2025;2025;2;Februar ;19;Mittwoch;0;0;;1
+20.02.2025;2025;2;Februar ;20;Donnerstag;0;0;;1
+21.02.2025;2025;2;Februar ;21;Freitag;0;0;;1
+22.02.2025;2025;2;Februar ;22;Samstag;1;0;;0
+23.02.2025;2025;2;Februar ;23;Sonntag;1;0;;0
+24.02.2025;2025;2;Februar ;24;Montag;0;0;;1
+25.02.2025;2025;2;Februar ;25;Dienstag;0;0;;1
+26.02.2025;2025;2;Februar ;26;Mittwoch;0;0;;1
+27.02.2025;2025;2;Februar ;27;Donnerstag;0;0;;1
+28.02.2025;2025;2;Februar ;28;Freitag;0;0;;1
+01.03.2025;2025;3;März ;1;Samstag;1;0;;0
+02.03.2025;2025;3;März ;2;Sonntag;1;0;;0
+03.03.2025;2025;3;März ;3;Montag;0;0;;1
+04.03.2025;2025;3;März ;4;Dienstag;0;0;;1
+05.03.2025;2025;3;März ;5;Mittwoch;0;0;;1
+06.03.2025;2025;3;März ;6;Donnerstag;0;0;;1
+07.03.2025;2025;3;März ;7;Freitag;0;0;;1
+08.03.2025;2025;3;März ;8;Samstag;1;0;;0
+09.03.2025;2025;3;März ;9;Sonntag;1;0;;0
+10.03.2025;2025;3;März ;10;Montag;0;0;;1
+11.03.2025;2025;3;März ;11;Dienstag;0;0;;1
+12.03.2025;2025;3;März ;12;Mittwoch;0;0;;1
+13.03.2025;2025;3;März ;13;Donnerstag;0;0;;1
+14.03.2025;2025;3;März ;14;Freitag;0;0;;1
+15.03.2025;2025;3;März ;15;Samstag;1;0;;0
+16.03.2025;2025;3;März ;16;Sonntag;1;0;;0
+17.03.2025;2025;3;März ;17;Montag;0;0;;1
+18.03.2025;2025;3;März ;18;Dienstag;0;0;;1
+19.03.2025;2025;3;März ;19;Mittwoch;0;0;;1
+20.03.2025;2025;3;März ;20;Donnerstag;0;0;;1
+21.03.2025;2025;3;März ;21;Freitag;0;0;;1
+22.03.2025;2025;3;März ;22;Samstag;1;0;;0
+23.03.2025;2025;3;März ;23;Sonntag;1;0;;0
+24.03.2025;2025;3;März ;24;Montag;0;0;;1
+25.03.2025;2025;3;März ;25;Dienstag;0;0;;1
+26.03.2025;2025;3;März ;26;Mittwoch;0;0;;1
+27.03.2025;2025;3;März ;27;Donnerstag;0;0;;1
+28.03.2025;2025;3;März ;28;Freitag;0;0;;1
+29.03.2025;2025;3;März ;29;Samstag;1;0;;0
+30.03.2025;2025;3;März ;30;Sonntag;1;0;;0
+31.03.2025;2025;3;März ;31;Montag;0;0;;1
+01.04.2025;2025;4;April ;1;Dienstag;0;0;;1
+02.04.2025;2025;4;April ;2;Mittwoch;0;0;;1
+03.04.2025;2025;4;April ;3;Donnerstag;0;0;;1
+04.04.2025;2025;4;April ;4;Freitag;0;0;;1
+05.04.2025;2025;4;April ;5;Samstag;1;0;;0
+06.04.2025;2025;4;April ;6;Sonntag;1;0;;0
+07.04.2025;2025;4;April ;7;Montag;0;0;;1
+08.04.2025;2025;4;April ;8;Dienstag;0;0;;1
+09.04.2025;2025;4;April ;9;Mittwoch;0;0;;1
+10.04.2025;2025;4;April ;10;Donnerstag;0;0;;1
+11.04.2025;2025;4;April ;11;Freitag;0;0;;1
+12.04.2025;2025;4;April ;12;Samstag;1;0;;0
+13.04.2025;2025;4;April ;13;Sonntag;1;0;;0
+14.04.2025;2025;4;April ;14;Montag;0;0;;1
+15.04.2025;2025;4;April ;15;Dienstag;0;0;;1
+16.04.2025;2025;4;April ;16;Mittwoch;0;0;;1
+17.04.2025;2025;4;April ;17;Donnerstag;0;0;;1
+18.04.2025;2025;4;April ;18;Freitag;0;1;Good Friday;0
+19.04.2025;2025;4;April ;19;Samstag;1;0;;0
+20.04.2025;2025;4;April ;20;Sonntag;1;0;;0
+21.04.2025;2025;4;April ;21;Montag;0;1;Easter Monday;0
+22.04.2025;2025;4;April ;22;Dienstag;0;0;;1
+23.04.2025;2025;4;April ;23;Mittwoch;0;0;;1
+24.04.2025;2025;4;April ;24;Donnerstag;0;0;;1
+25.04.2025;2025;4;April ;25;Freitag;0;0;;1
+26.04.2025;2025;4;April ;26;Samstag;1;0;;0
+27.04.2025;2025;4;April ;27;Sonntag;1;0;;0
+28.04.2025;2025;4;April ;28;Montag;0;0;;1
+29.04.2025;2025;4;April ;29;Dienstag;0;0;;1
+30.04.2025;2025;4;April ;30;Mittwoch;0;0;;1
+01.05.2025;2025;5;Mai ;1;Donnerstag;0;1;Labour Day;0
+02.05.2025;2025;5;Mai ;2;Freitag;0;0;;1
+03.05.2025;2025;5;Mai ;3;Samstag;1;0;;0
+04.05.2025;2025;5;Mai ;4;Sonntag;1;0;;0
+05.05.2025;2025;5;Mai ;5;Montag;0;0;;1
+06.05.2025;2025;5;Mai ;6;Dienstag;0;0;;1
+07.05.2025;2025;5;Mai ;7;Mittwoch;0;0;;1
+08.05.2025;2025;5;Mai ;8;Donnerstag;0;0;;1
+09.05.2025;2025;5;Mai ;9;Freitag;0;0;;1
+10.05.2025;2025;5;Mai ;10;Samstag;1;0;;0
+11.05.2025;2025;5;Mai ;11;Sonntag;1;0;;0
+12.05.2025;2025;5;Mai ;12;Montag;0;0;;1
+13.05.2025;2025;5;Mai ;13;Dienstag;0;0;;1
+14.05.2025;2025;5;Mai ;14;Mittwoch;0;0;;1
+15.05.2025;2025;5;Mai ;15;Donnerstag;0;0;;1
+16.05.2025;2025;5;Mai ;16;Freitag;0;0;;1
+17.05.2025;2025;5;Mai ;17;Samstag;1;0;;0
+18.05.2025;2025;5;Mai ;18;Sonntag;1;0;;0
+19.05.2025;2025;5;Mai ;19;Montag;0;0;;1
+20.05.2025;2025;5;Mai ;20;Dienstag;0;0;;1
+21.05.2025;2025;5;Mai ;21;Mittwoch;0;0;;1
+22.05.2025;2025;5;Mai ;22;Donnerstag;0;0;;1
+23.05.2025;2025;5;Mai ;23;Freitag;0;0;;1
+24.05.2025;2025;5;Mai ;24;Samstag;1;0;;0
+25.05.2025;2025;5;Mai ;25;Sonntag;1;0;;0
+26.05.2025;2025;5;Mai ;26;Montag;0;0;;1
+27.05.2025;2025;5;Mai ;27;Dienstag;0;0;;1
+28.05.2025;2025;5;Mai ;28;Mittwoch;0;0;;1
+29.05.2025;2025;5;Mai ;29;Donnerstag;0;0;;1
+30.05.2025;2025;5;Mai ;30;Freitag;0;0;;1
+31.05.2025;2025;5;Mai ;31;Samstag;1;0;;0
+01.06.2025;2025;6;Juni ;1;Sonntag;1;0;;0
+02.06.2025;2025;6;Juni ;2;Montag;0;0;;1
+03.06.2025;2025;6;Juni ;3;Dienstag;0;0;;1
+04.06.2025;2025;6;Juni ;4;Mittwoch;0;0;;1
+05.06.2025;2025;6;Juni ;5;Donnerstag;0;0;;1
+06.06.2025;2025;6;Juni ;6;Freitag;0;0;;1
+07.06.2025;2025;6;Juni ;7;Samstag;1;0;;0
+08.06.2025;2025;6;Juni ;8;Sonntag;1;0;;0
+09.06.2025;2025;6;Juni ;9;Montag;0;0;;1
+10.06.2025;2025;6;Juni ;10;Dienstag;0;0;;1
+11.06.2025;2025;6;Juni ;11;Mittwoch;0;0;;1
+12.06.2025;2025;6;Juni ;12;Donnerstag;0;0;;1
+13.06.2025;2025;6;Juni ;13;Freitag;0;0;;1
+14.06.2025;2025;6;Juni ;14;Samstag;1;0;;0
+15.06.2025;2025;6;Juni ;15;Sonntag;1;0;;0
+16.06.2025;2025;6;Juni ;16;Montag;0;0;;1
+17.06.2025;2025;6;Juni ;17;Dienstag;0;0;;1
+18.06.2025;2025;6;Juni ;18;Mittwoch;0;0;;1
+19.06.2025;2025;6;Juni ;19;Donnerstag;0;0;;1
+20.06.2025;2025;6;Juni ;20;Freitag;0;0;;1
+21.06.2025;2025;6;Juni ;21;Samstag;1;0;;0
+22.06.2025;2025;6;Juni ;22;Sonntag;1;0;;0
+23.06.2025;2025;6;Juni ;23;Montag;0;0;;1
+24.06.2025;2025;6;Juni ;24;Dienstag;0;0;;1
+25.06.2025;2025;6;Juni ;25;Mittwoch;0;0;;1
+26.06.2025;2025;6;Juni ;26;Donnerstag;0;0;;1
+27.06.2025;2025;6;Juni ;27;Freitag;0;0;;1
+28.06.2025;2025;6;Juni ;28;Samstag;1;0;;0
+29.06.2025;2025;6;Juni ;29;Sonntag;1;0;;0
+30.06.2025;2025;6;Juni ;30;Montag;0;0;;1
+01.07.2025;2025;7;Juli ;1;Dienstag;0;0;;1
+02.07.2025;2025;7;Juli ;2;Mittwoch;0;0;;1
+03.07.2025;2025;7;Juli ;3;Donnerstag;0;0;;1
+04.07.2025;2025;7;Juli ;4;Freitag;0;0;;1
+05.07.2025;2025;7;Juli ;5;Samstag;1;0;;0
+06.07.2025;2025;7;Juli ;6;Sonntag;1;0;;0
+07.07.2025;2025;7;Juli ;7;Montag;0;0;;1
+08.07.2025;2025;7;Juli ;8;Dienstag;0;0;;1
+09.07.2025;2025;7;Juli ;9;Mittwoch;0;0;;1
+10.07.2025;2025;7;Juli ;10;Donnerstag;0;0;;1
+11.07.2025;2025;7;Juli ;11;Freitag;0;0;;1
+12.07.2025;2025;7;Juli ;12;Samstag;1;0;;0
+13.07.2025;2025;7;Juli ;13;Sonntag;1;0;;0
+14.07.2025;2025;7;Juli ;14;Montag;0;0;;1
+15.07.2025;2025;7;Juli ;15;Dienstag;0;0;;1
+16.07.2025;2025;7;Juli ;16;Mittwoch;0;0;;1
+17.07.2025;2025;7;Juli ;17;Donnerstag;0;0;;1
+18.07.2025;2025;7;Juli ;18;Freitag;0;0;;1
+19.07.2025;2025;7;Juli ;19;Samstag;1;0;;0
+20.07.2025;2025;7;Juli ;20;Sonntag;1;0;;0
+21.07.2025;2025;7;Juli ;21;Montag;0;0;;1
+22.07.2025;2025;7;Juli ;22;Dienstag;0;0;;1
+23.07.2025;2025;7;Juli ;23;Mittwoch;0;0;;1
+24.07.2025;2025;7;Juli ;24;Donnerstag;0;0;;1
+25.07.2025;2025;7;Juli ;25;Freitag;0;0;;1
+26.07.2025;2025;7;Juli ;26;Samstag;1;0;;0
+27.07.2025;2025;7;Juli ;27;Sonntag;1;0;;0
+28.07.2025;2025;7;Juli ;28;Montag;0;0;;1
+29.07.2025;2025;7;Juli ;29;Dienstag;0;0;;1
+30.07.2025;2025;7;Juli ;30;Mittwoch;0;0;;1
+31.07.2025;2025;7;Juli ;31;Donnerstag;0;0;;1
+01.08.2025;2025;8;August ;1;Freitag;0;0;;1
+02.08.2025;2025;8;August ;2;Samstag;1;0;;0
+03.08.2025;2025;8;August ;3;Sonntag;1;0;;0
+04.08.2025;2025;8;August ;4;Montag;0;0;;1
+05.08.2025;2025;8;August ;5;Dienstag;0;0;;1
+06.08.2025;2025;8;August ;6;Mittwoch;0;0;;1
+07.08.2025;2025;8;August ;7;Donnerstag;0;0;;1
+08.08.2025;2025;8;August ;8;Freitag;0;0;;1
+09.08.2025;2025;8;August ;9;Samstag;1;0;;0
+10.08.2025;2025;8;August ;10;Sonntag;1;0;;0
+11.08.2025;2025;8;August ;11;Montag;0;0;;1
+12.08.2025;2025;8;August ;12;Dienstag;0;0;;1
+13.08.2025;2025;8;August ;13;Mittwoch;0;0;;1
+14.08.2025;2025;8;August ;14;Donnerstag;0;0;;1
+15.08.2025;2025;8;August ;15;Freitag;0;0;;1
+16.08.2025;2025;8;August ;16;Samstag;1;0;;0
+17.08.2025;2025;8;August ;17;Sonntag;1;0;;0
+18.08.2025;2025;8;August ;18;Montag;0;0;;1
+19.08.2025;2025;8;August ;19;Dienstag;0;0;;1
+20.08.2025;2025;8;August ;20;Mittwoch;0;0;;1
+21.08.2025;2025;8;August ;21;Donnerstag;0;0;;1
+22.08.2025;2025;8;August ;22;Freitag;0;0;;1
+23.08.2025;2025;8;August ;23;Samstag;1;0;;0
+24.08.2025;2025;8;August ;24;Sonntag;1;0;;0
+25.08.2025;2025;8;August ;25;Montag;0;0;;1
+26.08.2025;2025;8;August ;26;Dienstag;0;0;;1
+27.08.2025;2025;8;August ;27;Mittwoch;0;0;;1
+28.08.2025;2025;8;August ;28;Donnerstag;0;0;;1
+29.08.2025;2025;8;August ;29;Freitag;0;0;;1
+30.08.2025;2025;8;August ;30;Samstag;1;0;;0
+31.08.2025;2025;8;August ;31;Sonntag;1;0;;0
+01.09.2025;2025;9;September ;1;Montag;0;0;;1
+02.09.2025;2025;9;September ;2;Dienstag;0;0;;1
+03.09.2025;2025;9;September ;3;Mittwoch;0;0;;1
+04.09.2025;2025;9;September ;4;Donnerstag;0;0;;1
+05.09.2025;2025;9;September ;5;Freitag;0;0;;1
+06.09.2025;2025;9;September ;6;Samstag;1;0;;0
+07.09.2025;2025;9;September ;7;Sonntag;1;0;;0
+08.09.2025;2025;9;September ;8;Montag;0;0;;1
+09.09.2025;2025;9;September ;9;Dienstag;0;0;;1
+10.09.2025;2025;9;September ;10;Mittwoch;0;0;;1
+11.09.2025;2025;9;September ;11;Donnerstag;0;0;;1
+12.09.2025;2025;9;September ;12;Freitag;0;0;;1
+13.09.2025;2025;9;September ;13;Samstag;1;0;;0
+14.09.2025;2025;9;September ;14;Sonntag;1;0;;0
+15.09.2025;2025;9;September ;15;Montag;0;0;;1
+16.09.2025;2025;9;September ;16;Dienstag;0;0;;1
+17.09.2025;2025;9;September ;17;Mittwoch;0;0;;1
+18.09.2025;2025;9;September ;18;Donnerstag;0;0;;1
+19.09.2025;2025;9;September ;19;Freitag;0;0;;1
+20.09.2025;2025;9;September ;20;Samstag;1;0;;0
+21.09.2025;2025;9;September ;21;Sonntag;1;0;;0
+22.09.2025;2025;9;September ;22;Montag;0;0;;1
+23.09.2025;2025;9;September ;23;Dienstag;0;0;;1
+24.09.2025;2025;9;September ;24;Mittwoch;0;0;;1
+25.09.2025;2025;9;September ;25;Donnerstag;0;0;;1
+26.09.2025;2025;9;September ;26;Freitag;0;0;;1
+27.09.2025;2025;9;September ;27;Samstag;1;0;;0
+28.09.2025;2025;9;September ;28;Sonntag;1;0;;0
+29.09.2025;2025;9;September ;29;Montag;0;0;;1
+30.09.2025;2025;9;September ;30;Dienstag;0;0;;1
+01.10.2025;2025;10;Oktober ;1;Mittwoch;0;0;;1
+02.10.2025;2025;10;Oktober ;2;Donnerstag;0;0;;1
+03.10.2025;2025;10;Oktober ;3;Freitag;0;0;;1
+04.10.2025;2025;10;Oktober ;4;Samstag;1;0;;0
+05.10.2025;2025;10;Oktober ;5;Sonntag;1;0;;0
+06.10.2025;2025;10;Oktober ;6;Montag;0;0;;1
+07.10.2025;2025;10;Oktober ;7;Dienstag;0;0;;1
+08.10.2025;2025;10;Oktober ;8;Mittwoch;0;0;;1
+09.10.2025;2025;10;Oktober ;9;Donnerstag;0;0;;1
+10.10.2025;2025;10;Oktober ;10;Freitag;0;0;;1
+11.10.2025;2025;10;Oktober ;11;Samstag;1;0;;0
+12.10.2025;2025;10;Oktober ;12;Sonntag;1;0;;0
+13.10.2025;2025;10;Oktober ;13;Montag;0;0;;1
+14.10.2025;2025;10;Oktober ;14;Dienstag;0;0;;1
+15.10.2025;2025;10;Oktober ;15;Mittwoch;0;0;;1
+16.10.2025;2025;10;Oktober ;16;Donnerstag;0;0;;1
+17.10.2025;2025;10;Oktober ;17;Freitag;0;0;;1
+18.10.2025;2025;10;Oktober ;18;Samstag;1;0;;0
+19.10.2025;2025;10;Oktober ;19;Sonntag;1;0;;0
+20.10.2025;2025;10;Oktober ;20;Montag;0;0;;1
+21.10.2025;2025;10;Oktober ;21;Dienstag;0;0;;1
+22.10.2025;2025;10;Oktober ;22;Mittwoch;0;0;;1
+23.10.2025;2025;10;Oktober ;23;Donnerstag;0;0;;1
+24.10.2025;2025;10;Oktober ;24;Freitag;0;0;;1
+25.10.2025;2025;10;Oktober ;25;Samstag;1;0;;0
+26.10.2025;2025;10;Oktober ;26;Sonntag;1;0;;0
+27.10.2025;2025;10;Oktober ;27;Montag;0;0;;1
+28.10.2025;2025;10;Oktober ;28;Dienstag;0;0;;1
+29.10.2025;2025;10;Oktober ;29;Mittwoch;0;0;;1
+30.10.2025;2025;10;Oktober ;30;Donnerstag;0;0;;1
+31.10.2025;2025;10;Oktober ;31;Freitag;0;0;;1
+01.11.2025;2025;11;November ;1;Samstag;1;0;;0
+02.11.2025;2025;11;November ;2;Sonntag;1;0;;0
+03.11.2025;2025;11;November ;3;Montag;0;0;;1
+04.11.2025;2025;11;November ;4;Dienstag;0;0;;1
+05.11.2025;2025;11;November ;5;Mittwoch;0;0;;1
+06.11.2025;2025;11;November ;6;Donnerstag;0;0;;1
+07.11.2025;2025;11;November ;7;Freitag;0;0;;1
+08.11.2025;2025;11;November ;8;Samstag;1;0;;0
+09.11.2025;2025;11;November ;9;Sonntag;1;0;;0
+10.11.2025;2025;11;November ;10;Montag;0;0;;1
+11.11.2025;2025;11;November ;11;Dienstag;0;0;;1
+12.11.2025;2025;11;November ;12;Mittwoch;0;0;;1
+13.11.2025;2025;11;November ;13;Donnerstag;0;0;;1
+14.11.2025;2025;11;November ;14;Freitag;0;0;;1
+15.11.2025;2025;11;November ;15;Samstag;1;0;;0
+16.11.2025;2025;11;November ;16;Sonntag;1;0;;0
+17.11.2025;2025;11;November ;17;Montag;0;0;;1
+18.11.2025;2025;11;November ;18;Dienstag;0;0;;1
+19.11.2025;2025;11;November ;19;Mittwoch;0;0;;1
+20.11.2025;2025;11;November ;20;Donnerstag;0;0;;1
+21.11.2025;2025;11;November ;21;Freitag;0;0;;1
+22.11.2025;2025;11;November ;22;Samstag;1;0;;0
+23.11.2025;2025;11;November ;23;Sonntag;1;0;;0
+24.11.2025;2025;11;November ;24;Montag;0;0;;1
+25.11.2025;2025;11;November ;25;Dienstag;0;0;;1
+26.11.2025;2025;11;November ;26;Mittwoch;0;0;;1
+27.11.2025;2025;11;November ;27;Donnerstag;0;0;;1
+28.11.2025;2025;11;November ;28;Freitag;0;0;;1
+29.11.2025;2025;11;November ;29;Samstag;1;0;;0
+30.11.2025;2025;11;November ;30;Sonntag;1;0;;0
+01.12.2025;2025;12;Dezember ;1;Montag;0;0;;1
+02.12.2025;2025;12;Dezember ;2;Dienstag;0;0;;1
+03.12.2025;2025;12;Dezember ;3;Mittwoch;0;0;;1
+04.12.2025;2025;12;Dezember ;4;Donnerstag;0;0;;1
+05.12.2025;2025;12;Dezember ;5;Freitag;0;0;;1
+06.12.2025;2025;12;Dezember ;6;Samstag;1;0;;0
+07.12.2025;2025;12;Dezember ;7;Sonntag;1;0;;0
+08.12.2025;2025;12;Dezember ;8;Montag;0;0;;1
+09.12.2025;2025;12;Dezember ;9;Dienstag;0;0;;1
+10.12.2025;2025;12;Dezember ;10;Mittwoch;0;0;;1
+11.12.2025;2025;12;Dezember ;11;Donnerstag;0;0;;1
+12.12.2025;2025;12;Dezember ;12;Freitag;0;0;;1
+13.12.2025;2025;12;Dezember ;13;Samstag;1;0;;0
+14.12.2025;2025;12;Dezember ;14;Sonntag;1;0;;0
+15.12.2025;2025;12;Dezember ;15;Montag;0;0;;1
+16.12.2025;2025;12;Dezember ;16;Dienstag;0;0;;1
+17.12.2025;2025;12;Dezember ;17;Mittwoch;0;0;;1
+18.12.2025;2025;12;Dezember ;18;Donnerstag;0;0;;1
+19.12.2025;2025;12;Dezember ;19;Freitag;0;0;;1
+20.12.2025;2025;12;Dezember ;20;Samstag;1;0;;0
+21.12.2025;2025;12;Dezember ;21;Sonntag;1;0;;0
+22.12.2025;2025;12;Dezember ;22;Montag;0;0;;1
+23.12.2025;2025;12;Dezember ;23;Dienstag;0;0;;1
+24.12.2025;2025;12;Dezember ;24;Mittwoch;0;0;;1
+25.12.2025;2025;12;Dezember ;25;Donnerstag;0;1;Christmas Day;0
+26.12.2025;2025;12;Dezember ;26;Freitag;0;0;;1
+27.12.2025;2025;12;Dezember ;27;Samstag;1;0;;0
+28.12.2025;2025;12;Dezember ;28;Sonntag;1;0;;0
+29.12.2025;2025;12;Dezember ;29;Montag;0;0;;1
+30.12.2025;2025;12;Dezember ;30;Dienstag;0;0;;1
+31.12.2025;2025;12;Dezember ;31;Mittwoch;0;0;;1
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
+;;;;;;;;;
